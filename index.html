@@ -239,6 +239,25 @@
   .card h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; line-height: 1.18; letter-spacing: -.015em; margin: 6px 0 0; text-wrap: balance; }
   .card .note { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.5; }
   .card .spacer { flex: 1; }
+  .media {
+    margin: -18px -18px 6px; aspect-ratio: 16 / 10; background: #fff; border-bottom: 1px solid var(--line);
+    display: grid; place-items: center; overflow: hidden; position: relative;
+  }
+  @media (min-width: 620px) { .media { aspect-ratio: 4 / 3; } }
+  .media img { width: 100%; height: 100%; object-fit: contain; padding: 14px; display: block; }
+  .media .ph { display: none; }
+  .media.noimg {
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,.7), transparent 60%),
+      var(--accent-tint);
+  }
+  .media.noimg .ph { display: block; width: 64px; height: 64px; color: var(--accent); opacity: .75; }
+  .media.noimg .ph svg { width: 100%; height: 100%; stroke-width: 1.1; }
+  .card.is-claimed .media { background: #F1F3EF; }
+  .card.is-claimed .media img { filter: grayscale(.7); opacity: .55; }
+  .card.is-claimed .media .ph { filter: grayscale(1); opacity: .35; }
+  .photo-preview { aspect-ratio: 4 / 3; border: 1px solid var(--line); border-radius: 12px; display: grid; place-items: center; overflow: hidden; background: #fff; color: var(--faint); font-size: 13px; text-align: center; padding: 8px; }
+  .photo-preview img { width: 100%; height: 100%; object-fit: contain; }
   .actions { display: grid; grid-template-columns: 1fr 1.25fr; gap: 8px; margin-top: 6px; }
   .actions > :only-child { grid-column: 1 / -1; }
   .actions .btn-text { justify-self: center; }
@@ -504,19 +523,19 @@ const CAT_ICON = {
 };
 
 const SEED = [
-  { id: "needoh",     order: 1,  cat: "crafts", title: "NeeDoh Squish Toy", price: "£4–£14",
+  { id: "needoh", img: "https://www.mysmallworld.co.uk/cdn/shop/collections/needoh-fuzz-ball-flower-power-6.jpg?crop=center&height=800&width=800",     order: 1,  cat: "crafts", title: "NeeDoh Squish Toy", price: "£4–£14",
     note: "Any fun texture or colour (e.g., Nice Cube or Gumdrop).",
     url: "https://www.mysmallworld.co.uk/collections/the-needoh-shop" },
-  { id: "lottie",     order: 2,  cat: "crafts", title: "Lottie Brooks's Twelve Disasters of Christmas (Katie Kirby)", price: "£14.99",
+  { id: "lottie", img: "https://redlionbooks.co.uk/wp-content/uploads/9780241769416-jacket-large.webp",     order: 2,  cat: "crafts", title: "Lottie Brooks's Twelve Disasters of Christmas (Katie Kirby)", price: "£14.99",
     note: "Hardback book — available at Waterstones, Daunt Books, or local bookshops.",
     url: "https://redlionbooks.co.uk/product/lottie-brookss-twelve-disasters-of-christmas-by-katie-kirby/" },
-  { id: "slime",      order: 3,  cat: "crafts", title: "PeachyBbies Slime", price: "£8–£15",
+  { id: "slime", img: "https://peachybbies.com/cdn/shop/files/Peachybbies-metaimage-min.jpg?v=1696228320",      order: 3,  cat: "crafts", title: "PeachyBbies Slime", price: "£8–£15",
     note: "Fruity, cloud, or butter slime textures are favourites.",
     url: "https://peachybbies.com/en-gb" },
   { id: "clay",       order: 4,  cat: "crafts", title: "Air-Dry Clay Starter Kit", price: "£10–£20",
     note: "DAS white air-dry clay + sculpting tools & varnish.",
     url: "https://www.hobbycraft.co.uk/hobbies-games/clay-modelling/air-drying-clay/" },
-  { id: "starbucks",  order: 5,  cat: "style",  title: "Starbucks Gift Card", price: "£10–£25",
+  { id: "starbucks", img: "https://files.poweredbyprezzee.com/products/7af951a6-2a13-004b-f0eb-a87382a5b2e7/24fa38cb-d6c2-4e8a-b8ef-a42845d06deb/Starbucks_updated_UK_452_280.jpg",  order: 5,  cat: "style",  title: "Starbucks Gift Card", price: "£10–£25",
     note: "She loves iced drinks & hot chocolates — physical card or eGift.",
     url: "https://prezzee.uk/en-gb/uk/store/starbucks-uk-gift-card" },
   { id: "cookbook",   order: 6,  cat: "crafts", title: "Teen Baking Cookbook", price: "£12–£20",
@@ -540,7 +559,7 @@ const SEED = [
   { id: "sports",     order: 12, cat: "gaming", title: "Nintendo Switch Sports", price: "£39.99",
     note: "Includes leg strap bundle if available.",
     url: "https://www.smythstoys.com/uk/en-gb/" },
-  { id: "westfield",  order: 13, cat: "style",  title: "Westfield London Gift Card", price: "£20–£50",
+  { id: "westfield", img: "https://assets.westfield.com/images/57001l05agvi/3eQGuNbtnzDJXE1vs5eOdY/55dc12353f0224b6769a36dec5cd304b/2606Services-web-event-digital-gift-card-1366x1366-v1__1_.jpg?w=800&q=75&fm=webp&fit=fill",  order: 13, cat: "style",  title: "Westfield London Gift Card", price: "£20–£50",
     note: "For shopping trips at Westfield White City.",
     url: "https://www.westfield.com/en/united-kingdom/london/services/giftcard" },
   { id: "donut",      order: 14, cat: "crafts", title: "Mini Donut Maker", price: "£20–£30",
@@ -601,7 +620,7 @@ function firebaseOptions() {
 
 function createLocalStore() {
   const KEY = `wishlist:${CONFIG.DB_PATH}`;
-  const read = () => { const d = local.get(KEY, null) || {}; return { claims: d.claims || {}, extras: d.extras || {} }; };
+  const read = () => { const d = local.get(KEY, null) || {}; return { claims: d.claims || {}, extras: d.extras || {}, photos: d.photos || {} }; };
   let listener = () => {};
   const write = (d) => { local.set(KEY, d); listener(read()); };
   return {
@@ -624,7 +643,8 @@ function createLocalStore() {
     },
     async forceUnclaim(id) { const d = read(); delete d.claims[id]; write(d); },
     async addItem(item) { const d = read(); const id = "c" + Date.now().toString(36); d.extras[id] = item; write(d); return id; },
-    async removeItem(id) { const d = read(); delete d.extras[id]; delete d.claims[id]; write(d); },
+    async removeItem(id) { const d = read(); delete d.extras[id]; delete d.claims[id]; delete d.photos[id]; write(d); },
+    async setPhoto(id, url) { const d = read(); if (url) d.photos[id] = url; else delete d.photos[id]; write(d); },
   };
 }
 
@@ -643,7 +663,7 @@ async function createFirebaseStore() {
     subscribe(cb, onError, onConnected) {
       onValue(ref(db, P), snap => {
         const v = snap.val() || {};
-        cb({ claims: v.claims || {}, extras: v.extras || {} });
+        cb({ claims: v.claims || {}, extras: v.extras || {}, photos: v.photos || {} });
       }, onError);
       onValue(ref(db, ".info/connected"), s => onConnected(!!s.val()));
     },
@@ -665,15 +685,16 @@ async function createFirebaseStore() {
     async forceUnclaim(id) { await remove(ref(db, `${P}/claims/${id}`)); },
     async addItem(item) { const r = push(ref(db, `${P}/extras`)); await set(r, item); return r.key; },
     async removeItem(id) {
-      await Promise.all([remove(ref(db, `${P}/extras/${id}`)), remove(ref(db, `${P}/claims/${id}`))]);
+      await Promise.all([remove(ref(db, `${P}/extras/${id}`)), remove(ref(db, `${P}/claims/${id}`)), remove(ref(db, `${P}/photos/${id}`))]);
     },
+    async setPhoto(id, url) { await (url ? set(ref(db, `${P}/photos/${id}`), url) : remove(ref(db, `${P}/photos/${id}`))); },
   };
 }
 
 /* ---------------- App state ---------------- */
 const state = {
   db: null,
-  data: { claims: {}, extras: {} },
+  data: { claims: {}, extras: {}, photos: {} },
   loaded: false,
   connected: null,
   syncError: null,
@@ -702,10 +723,11 @@ function allItems() {
     .map(([id, x]) => ({
       id, custom: true, order: 1000, createdAt: Number(x.createdAt) || 0,
       title: clip(x.title, 120), cat: CAT_LABEL[x.cat] ? x.cat : "style",
-      price: clip(x.price, 40) || "—", note: clip(x.note, 300), url: x.url || "",
+      price: clip(x.price, 40) || "—", note: clip(x.note, 300), url: x.url || "", img: x.img || "",
     }));
   return [...SEED.map(s => ({ ...s, createdAt: 0 })), ...extras].map(i => ({ ...i, ...parsePrice(i.price) }));
 }
+const photoOf = i => safeUrl(state.data.photos?.[i.id]) || safeUrl(i.img);
 const claimOf = id => normaliseClaim(state.data.claims?.[id]);
 
 function featuredCmp(a, b) {
@@ -807,8 +829,16 @@ function cardHTML(i) {
   if (state.organiser && i.custom) {
     actions += `<button class="btn-text" type="button" data-act="remove" data-id="${esc(i.id)}">Remove gift</button>`;
   }
+  if (state.organiser) {
+    actions += `<button class="btn-text" type="button" data-act="photo" data-id="${esc(i.id)}">${photoOf(i) ? "Change photo" : "Add photo"}</button>`;
+  }
+  const src = photoOf(i);
   return `
     <article class="card cat-${esc(i.cat)}${c ? " is-claimed" : ""}" data-id="${esc(i.id)}">
+      <div class="media${src ? "" : " noimg"}">
+        ${src ? `<img src="${esc(src)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()">` : ""}
+        <span class="ph" aria-hidden="true">${CAT_ICON[i.cat]}</span>
+      </div>
       <div class="card-top">
         <span class="tag"><span class="ico">${CAT_ICON[i.cat]}</span><span class="lbl">${esc(CAT_LABEL[i.cat])}</span>${i.custom ? ` <span class="custom-tag">New</span>` : ""}</span>
         ${c ? `<span class="badge">Claimed ✓</span>` : `<span class="price">${esc(i.price)}</span>`}
@@ -1101,6 +1131,43 @@ function confirmRemove(id) {
   });
 }
 
+function openPhoto(id) {
+  const item = findItem(id);
+  if (!item) return;
+  const current = safeUrl(state.data.photos?.[id]) || "";
+  openModal("Gift photo", `
+    <p class="sheet-sub"><strong>${esc(item.title)}</strong></p>
+    <form id="photo-form" novalidate>
+      <label class="field"><span>Photo link</span>
+        <input name="url" type="url" inputmode="url" maxlength="800" placeholder="https://…" autocapitalize="off" autocorrect="off" value="${esc(current)}">
+        <small>On the shop's page, press and hold the product photo, choose “Copy image address” (or “Copy image link”), then paste it here.</small></label>
+      <div class="photo-preview" id="photo-preview">${photoOf(item) ? `<img src="${esc(photoOf(item))}" alt="" referrerpolicy="no-referrer">` : "No photo yet"}</div>
+      <p class="form-err" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Save photo</button>
+      ${current ? `<button class="btn btn-block" type="button" id="photo-clear">Remove custom photo</button>` : ""}
+    </form>`, sheet => {
+    const form = $("#photo-form", sheet), prev = $("#photo-preview", sheet);
+    const show = () => {
+      const u = safeUrl(form.url.value.trim());
+      prev.innerHTML = u ? `<img src="${esc(u)}" alt="" referrerpolicy="no-referrer">` : "No photo yet";
+      const img = prev.querySelector("img");
+      if (img) img.onerror = () => { prev.textContent = "That link didn't load as an image. Try copying the image address again."; };
+    };
+    form.url.addEventListener("input", show);
+    $("#photo-clear", sheet)?.addEventListener("click", async () => {
+      try { await state.db.setPhoto(id, null); closeModal(); toast("Photo removed"); } catch (e) { console.error(e); toast("Couldn't save. Check your connection."); }
+    });
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const u = safeUrl(form.url.value.trim());
+      if (!u) return formError(form, "Paste a link starting with https://");
+      const btn = $("button[type=submit]", form); busy(btn, true, "Saving…");
+      try { await state.db.setPhoto(id, u); closeModal(); toast("Photo saved"); }
+      catch (err) { console.error(err); busy(btn, false); formError(form, "Couldn't save. Check your connection."); }
+    });
+  });
+}
+
 function openAddGift() {
   openModal("Add a new gift", `
     <form id="add-form" novalidate>
@@ -1109,6 +1176,7 @@ function openAddGift() {
         <select name="cat">${CATEGORIES.map(c => `<option value="${c.id}">${esc(c.label)}</option>`).join("")}</select></label>
       <label class="field"><span>Price <em>*</em></span><input name="price" maxlength="40" required placeholder="e.g. £15 or £10–£20" inputmode="text"></label>
       <label class="field"><span>Note</span><textarea name="note" maxlength="300" rows="2" placeholder="Sizes, colours, preferences…"></textarea></label>
+      <label class="field"><span>Photo link (optional)</span><input name="img" type="url" inputmode="url" maxlength="800" placeholder="https://… (press and hold a product photo → Copy image address)" autocapitalize="off" autocorrect="off"></label>
       <label class="field"><span>Shop link (URL)</span><input name="url" type="url" inputmode="url" maxlength="500" placeholder="https://…" autocapitalize="off" autocorrect="off"></label>
       <p class="form-err" role="alert"></p>
       <button class="btn btn-primary btn-block" type="submit">Add to Wishlist</button>
@@ -1130,7 +1198,8 @@ function openAddGift() {
       const btn = $("button[type=submit]", form);
       busy(btn, true, "Adding…");
       try {
-        await state.db.addItem({ title, cat: form.cat.value, price, note: clip(form.note.value, 300), url, createdAt: Date.now() });
+        const img = safeUrl(form.img.value.trim()) || "";
+        await state.db.addItem({ title, cat: form.cat.value, price, note: clip(form.note.value, 300), url, img, createdAt: Date.now() });
         closeModal(); toast("Gift added to the list");
       } catch (err) { console.error(err); busy(btn, false); formError(form, "Couldn't save. Check your connection and database rules."); }
     });
@@ -1201,6 +1270,7 @@ document.addEventListener("click", e => {
     case "reset": confirmReset(id); break;
     case "remove": confirmRemove(id); break;
     case "add-gift": openAddGift(); break;
+    case "photo": openPhoto(id); break;
     case "export": exportSummary(); break;
     case "lock": lockOrganiser(); break;
     case "dismiss-banner": state.bannerDismissed = true; local.set("wishlist:bannerDismissed", true); renderOrganiserArea(); break;
