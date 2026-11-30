@@ -423,8 +423,9 @@
    1) FIREBASE (for live sync across everyone's phones)
       Firebase console → Project settings → General → "Your apps" → Web app
       → copy the values from the firebaseConfig snippet into the object below.
-      The important ones are apiKey and databaseURL (Realtime Database URL,
-      e.g. https://your-project-default-rtdb.europe-west1.firebasedatabase.app).
+      Only databaseURL is required (the Realtime Database URL shown at the top
+      of its Data tab, e.g.
+      https://your-project-default-rtdb.europe-west1.firebasedatabase.app).
 
       While these still say "PASTE_…", the page falls back to saving claims
       in this browser only (localStorage) and shows a reminder in Organiser View.
@@ -548,8 +549,12 @@ function fmtDate(ts) {
 
 /* ---------------- Data stores ---------------- */
 function isFirebaseConfigured() {
-  const c = CONFIG.firebase || {};
-  return !!(c.apiKey && c.databaseURL && !/PASTE/i.test(c.apiKey + c.databaseURL) && /^https:\/\//.test(c.databaseURL));
+  const url = (CONFIG.firebase || {}).databaseURL || "";
+  return !/PASTE/i.test(url) && /^https:\/\//.test(url);
+}
+// Only the databaseURL is required; any other fields still saying "PASTE…" are left out.
+function firebaseOptions() {
+  return Object.fromEntries(Object.entries(CONFIG.firebase || {}).filter(([, v]) => v && !/PASTE/i.test(v)));
 }
 
 function createLocalStore() {
@@ -588,7 +593,7 @@ async function createFirebaseStore() {
     import(`${base}/firebase-database.js`),
   ]);
   const { getDatabase, ref, onValue, runTransaction, set, remove, push } = db$;
-  const app = initializeApp(CONFIG.firebase);
+  const app = initializeApp(firebaseOptions());
   const db = getDatabase(app);
   const P = CONFIG.DB_PATH;
   return {
