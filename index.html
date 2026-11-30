@@ -1,0 +1,1220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rose's Christmas Wishlist 🎄</title>
+<meta name="description" content="Browse Rose's Christmas wishlist and claim a gift so nobody buys the same thing twice.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1B4332">
+<meta name="color-scheme" content="light">
+<!-- WhatsApp / social link preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rose's Christmas Wishlist 🎄">
+<meta property="og:description" content="Pick a gift, tap “Claim This Gift”, and nobody doubles up. Thank you!">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #FAF8F5;
+    --card: #FFFFFF;
+    --ink: #1E2422;
+    --muted: #5E6A65;
+    --faint: #8A948F;
+    --line: #E9E3DA;
+    --line-strong: #D9D1C5;
+    --green: #1B4332;
+    --green-2: #2D6A4F;
+    --green-tint: #EEF4F0;
+    --berry: #9B2226;
+    --berry-tint: #F8ECEC;
+    --sage-bg: #E4ECE6;
+    --sage-ink: #3D5C4B;
+    --gold: #B08940;
+    --radius: 16px;
+    --radius-sm: 10px;
+    --shadow: 0 1px 2px rgba(30, 36, 34, .04), 0 4px 16px rgba(30, 36, 34, .04);
+    --shadow-lg: 0 12px 40px rgba(30, 36, 34, .18);
+    --sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --safe-b: env(safe-area-inset-bottom, 0px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 140px; }
+  html.modal-open, html.modal-open body { overflow: hidden; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  a { color: var(--green-2); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  :focus-visible { outline: 2px solid var(--green-2); outline-offset: 2px; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+  /* ---------- Header ---------- */
+  .site-header { padding: 20px 0 8px; position: relative; }
+  .topline {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--berry); font-weight: 600;
+  }
+  .topline .dots { display: inline-flex; gap: 6px; align-items: center; }
+  .topline .dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--berry); display: inline-block; }
+  .topline .dots i:nth-child(2) { background: var(--gold); }
+  .topline .dots i:nth-child(3) { background: var(--green-2); }
+  .org-link {
+    min-height: 44px; min-width: 44px; padding: 0 12px; border: 1px solid transparent; background: none;
+    border-radius: 999px; color: var(--faint); font-size: 13px; letter-spacing: 0; text-transform: none; font-weight: 500;
+    display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  }
+  .org-link:hover { color: var(--green); border-color: var(--line); background: var(--card); }
+  .org-link svg { width: 16px; height: 16px; }
+
+  h1 {
+    font-family: var(--serif); font-weight: 500; font-optical-sizing: auto;
+    font-size: clamp(34px, 9vw, 60px); line-height: 1.02; letter-spacing: -.02em;
+    margin: 14px 0 12px; color: var(--green);
+  }
+  h1 .tree { font-size: .8em; }
+  .lede { font-size: 16px; color: var(--muted); max-width: 640px; margin: 0 0 16px; }
+  .lede strong { color: var(--ink); font-weight: 600; }
+
+  .steps {
+    list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px;
+    grid-template-columns: 1fr; max-width: 820px;
+  }
+  .steps li {
+    display: flex; gap: 12px; align-items: flex-start; background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius-sm); padding: 10px 14px; font-size: 14px; color: var(--muted);
+  }
+  .steps b {
+    flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--green-tint); color: var(--green);
+    display: grid; place-items: center; font-size: 12px; font-weight: 700; margin-top: 1px;
+  }
+  .steps strong { color: var(--ink); font-weight: 600; }
+  .size-note {
+    display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--berry);
+    background: var(--berry-tint); border-radius: var(--radius-sm); padding: 10px 14px; margin: 0 0 18px; max-width: 820px;
+  }
+
+  /* ---------- Progress ---------- */
+  .progress { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; max-width: 820px; }
+  .progress-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .progress-label { font-weight: 600; font-size: 15px; }
+  .progress-label .num { font-family: var(--serif); font-size: 22px; color: var(--green); font-weight: 600; }
+  .progress-sub { font-size: 13px; color: var(--faint); }
+  .bar { height: 8px; background: var(--green-tint); border-radius: 99px; overflow: hidden; margin-top: 10px; }
+  .bar > span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--green), var(--green-2)); border-radius: 99px; transition: width .5s ease; }
+
+  /* ---------- Organiser bar ---------- */
+  .org-bar {
+    margin-top: 16px; background: var(--green); color: #fff; border-radius: var(--radius); padding: 12px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  }
+  .org-bar .org-title { font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 8px; margin-right: auto; padding-left: 4px; }
+  .sync-dot { width: 8px; height: 8px; border-radius: 50%; background: #F2C94C; display: inline-block; }
+  .sync-dot.on { background: #7DDB9F; }
+  .sync-dot.off { background: #F28B82; }
+  .org-bar .sync { font-weight: 400; opacity: .85; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
+  .org-bar .btn { min-height: 40px; }
+  .btn-light { background: #fff; color: var(--green); border: 1px solid #fff; }
+  .btn-outline-light { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.4); }
+
+  .banner {
+    margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; background: #FFF8E6; border: 1px solid #EED9A4;
+    color: #6B5416; border-radius: var(--radius-sm); padding: 10px 8px 10px 14px; font-size: 14px;
+  }
+  .banner.error { background: var(--berry-tint); border-color: #E7C3C4; color: var(--berry); }
+  .banner p { margin: 0; flex: 1; padding-top: 2px; }
+  .banner code { font-size: 12.5px; background: rgba(0,0,0,.05); padding: 1px 5px; border-radius: 4px; }
+  .banner .icon-btn { color: inherit; margin: -6px 0; }
+
+  /* ---------- Filter bar ---------- */
+  .filters {
+    position: sticky; top: 0; z-index: 20; margin-top: 18px;
+    background: rgba(250, 248, 245, .92); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px);
+    border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s;
+  }
+  .filters.stuck { border-bottom-color: var(--line); box-shadow: 0 6px 18px rgba(30,36,34,.05); }
+  .filters .wrap { padding-top: 10px; padding-bottom: 10px; }
+  .filter-top { display: flex; gap: 8px; }
+  .search { position: relative; flex: 1; min-width: 0; }
+  .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--faint); pointer-events: none; }
+  .search input {
+    width: 100%; height: 44px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--card);
+    padding: 0 14px 0 40px; font-size: 16px; -webkit-appearance: none; appearance: none;
+  }
+  .search input::placeholder { color: var(--faint); }
+  .sort {
+    height: 44px; border-radius: 999px; border: 1px solid var(--line-strong); background-color: var(--card);
+    padding: 0 34px 0 14px; font-size: 14px; font-weight: 500; -webkit-appearance: none; appearance: none; max-width: 46%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235E6A65' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center; cursor: pointer;
+  }
+  .pills {
+    display: flex; gap: 8px; margin: 10px -16px 0; padding: 0 16px 2px; overflow-x: auto; scrollbar-width: none;
+    -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain;
+  }
+  .pills::-webkit-scrollbar { display: none; }
+  @media (min-width: 1000px) { .pills { flex-wrap: wrap; overflow: visible; margin: 10px 0 0; padding: 0; } }
+  @media (max-width: 619px) { .steps li { padding: 8px 12px; font-size: 13.5px; } }
+  .pill {
+    flex: none; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line-strong);
+    background: var(--card); font-size: 14px; font-weight: 500; color: var(--ink); cursor: pointer; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 8px; transition: background .15s, color .15s, border-color .15s;
+  }
+  .pill:hover { border-color: var(--green-2); }
+  .pill[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+  .pill.toggle .sw { width: 28px; height: 16px; border-radius: 99px; background: var(--line-strong); position: relative; transition: background .15s; }
+  .pill.toggle .sw::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; transition: transform .15s; }
+  .pill.toggle[aria-pressed="true"] .sw { background: #7DDB9F; }
+  .pill.toggle[aria-pressed="true"] .sw::after { transform: translateX(12px); }
+  .pill-sep { flex: none; width: 1px; background: var(--line-strong); margin: 8px 2px; }
+
+  /* ---------- Grid & cards ---------- */
+  main { padding: 8px 0 40px; }
+  .section { margin-top: 22px; }
+  .section-head { display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px; }
+  .section-head h2 { font-family: var(--sans); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--green); margin: 0; }
+  .section-head .count { font-size: 13px; color: var(--faint); }
+  .section-head::after { content: ""; flex: 1; height: 1px; background: var(--line); align-self: center; }
+
+  .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 620px) { .grid { grid-template-columns: repeat(2, 1fr); } .steps { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px;
+    display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); position: relative;
+    transition: opacity .25s, background .25s, border-color .25s;
+    animation: fadeUp .35s ease both;
+  }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .tag { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .price {
+    font-weight: 700; font-size: 14px; color: var(--berry); background: var(--berry-tint);
+    padding: 4px 10px; border-radius: 999px; white-space: nowrap;
+  }
+  .card h3 { font-family: var(--serif); font-weight: 500; font-size: 21px; line-height: 1.2; letter-spacing: -.01em; margin: 2px 0 0; }
+  .card .note { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .card .spacer { flex: 1; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+  .actions .btn { flex: 1 1 auto; }
+
+  .card.is-claimed { background: #FCFBF8; border-color: var(--line); box-shadow: none; }
+  .card.is-claimed h3, .card.is-claimed .note, .card.is-claimed .card-top { opacity: .55; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--sage-ink);
+    background: var(--sage-bg); padding: 5px 11px; border-radius: 999px;
+  }
+  .badge.mine { background: var(--green-tint); color: var(--green); font-weight: 600; }
+  .claim-box { border-top: 1px dashed var(--line-strong); padding-top: 12px; display: grid; gap: 6px; }
+  .claim-box .who { font-size: 13.5px; color: var(--muted); margin: 0; }
+  .pub-note { margin: 0; font-size: 14px; color: var(--ink); background: var(--sage-bg); border-radius: var(--radius-sm); padding: 8px 12px; }
+  .pub-note::before { content: "Note: "; font-weight: 600; color: var(--sage-ink); }
+  .org-info {
+    margin: 4px 0 0; font-size: 13.5px; background: var(--green-tint); border: 1px solid #D5E4DA; border-radius: var(--radius-sm); padding: 10px 12px; display: grid; gap: 4px;
+  }
+  .org-info .lbl { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--green-2); }
+  .org-info .claimer { font-weight: 700; color: var(--green); font-size: 15px; }
+  .org-info .priv { color: var(--ink); }
+  .custom-tag { font-size: 11px; font-weight: 600; color: var(--gold); border: 1px solid #E8D7B0; border-radius: 99px; padding: 2px 8px; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--card);
+    font-weight: 600; font-size: 14.5px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    text-decoration: none; color: var(--ink); transition: background .15s, border-color .15s, transform .05s; white-space: nowrap;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn-primary { background: var(--green); border-color: var(--green); color: #fff; }
+  .btn-primary:hover { background: #143627; }
+  .btn-ghost:hover { border-color: var(--green-2); color: var(--green); }
+  .btn-danger { background: #fff; color: var(--berry); border-color: #E7C3C4; }
+  .btn-danger:hover { background: var(--berry-tint); }
+  .btn-block { width: 100%; }
+  .btn-text {
+    min-height: 44px; background: none; border: none; color: var(--muted); font-size: 13.5px; font-weight: 500;
+    text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 0 4px;
+  }
+  .btn-text:hover { color: var(--green); }
+  .icon-btn {
+    width: 44px; height: 44px; flex: none; border: none; background: none; border-radius: 50%; cursor: pointer; font-size: 24px; line-height: 1;
+    display: grid; place-items: center; color: var(--muted);
+  }
+  .icon-btn:hover { background: rgba(0,0,0,.05); }
+
+  /* ---------- Empty ---------- */
+  .empty { text-align: center; padding: 48px 16px; color: var(--muted); }
+  .empty h2 { font-family: var(--serif); font-weight: 500; color: var(--ink); font-size: 24px; margin: 0 0 6px; }
+
+  /* ---------- Footer ---------- */
+  footer { border-top: 1px solid var(--line); padding: 24px 0 calc(32px + var(--safe-b)); color: var(--faint); font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+  /* ---------- Modal / bottom sheet ---------- */
+  .modal { position: fixed; inset: 0; z-index: 100; display: flex; align-items: flex-end; justify-content: center; }
+  .modal[hidden] { display: none; }
+  .backdrop { position: absolute; inset: 0; background: rgba(20, 28, 24, .45); opacity: 0; transition: opacity .22s ease; }
+  .sheet {
+    position: relative; width: 100%; max-height: 92vh; max-height: 92dvh; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--card); border-radius: 22px 22px 0 0; box-shadow: var(--shadow-lg);
+    padding: 8px 20px calc(20px + var(--safe-b));
+    transform: translateY(100%); transition: transform .28s cubic-bezier(.2,.8,.2,1);
+  }
+  .modal.open .backdrop { opacity: 1; }
+  .modal.open .sheet { transform: none; }
+  .grabber { width: 40px; height: 5px; border-radius: 9px; background: var(--line-strong); margin: 4px auto 6px; }
+  .sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .sheet-head h2 { font-family: var(--sans); font-size: 20px; font-weight: 700; margin: 8px 0 0; line-height: 1.25; }
+  .sheet-sub { margin: 4px 0 16px; color: var(--muted); font-size: 14.5px; }
+  .sheet-sub strong { color: var(--ink); font-family: var(--serif); font-weight: 500; font-size: 16px; }
+  @media (min-width: 620px) {
+    .modal { align-items: center; padding: 24px; }
+    .sheet { max-width: 480px; border-radius: 22px; padding: 12px 24px 24px; transform: translateY(12px) scale(.98); opacity: 0; transition: transform .22s ease, opacity .22s ease; }
+    .modal.open .sheet { opacity: 1; }
+    .grabber { display: none; }
+  }
+
+  form { display: grid; gap: 14px; }
+  .field { display: grid; gap: 6px; }
+  .field > span { font-size: 14px; font-weight: 600; }
+  .field > span em { color: var(--berry); font-style: normal; }
+  .field small, .check small { color: var(--faint); font-size: 12.5px; font-weight: 400; }
+  .field input, .field textarea, .field select {
+    width: 100%; min-height: 48px; border: 1px solid var(--line-strong); border-radius: 12px; padding: 12px 14px;
+    font-size: 16px; background: #fff; -webkit-appearance: none; appearance: none;
+  }
+  .field textarea { resize: vertical; min-height: 72px; }
+  .field select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235E6A65' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--green-2); box-shadow: 0 0 0 3px rgba(45,106,79,.15); }
+  .field input.pin { letter-spacing: .5em; font-size: 22px; text-align: center; max-width: 180px; font-variant-numeric: tabular-nums; }
+  .check { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--cream); }
+  .check input { width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--green); flex: none; }
+  .check span { display: grid; gap: 2px; font-size: 14px; }
+  .form-err { color: var(--berry); font-size: 14px; font-weight: 500; margin: 0; min-height: 0; }
+  .form-err:empty { display: none; }
+  .shake { animation: shake .35s; }
+  @keyframes shake { 20%,60% { transform: translateX(-6px); } 40%,80% { transform: translateX(6px); } }
+  .summary-text { width: 100%; min-height: 260px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; border: 1px solid var(--line-strong); border-radius: 12px; padding: 12px; }
+  .success-mark { width: 56px; height: 56px; border-radius: 50%; background: var(--green-tint); color: var(--green); display: grid; place-items: center; font-size: 28px; margin: 8px auto 4px; }
+  .center { text-align: center; }
+
+  /* ---------- Toast ---------- */
+  .toast {
+    position: fixed; left: 50%; bottom: calc(20px + var(--safe-b)); transform: translate(-50%, 20px); z-index: 200;
+    background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 12px; font-size: 14.5px; font-weight: 500;
+    box-shadow: var(--shadow-lg); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; max-width: calc(100% - 32px); text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="topline">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Christmas 2026</span>
+      <button class="org-link" id="org-open-top" type="button" aria-label="Organiser View">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <span id="org-top-label">Organiser</span>
+      </button>
+    </div>
+
+    <h1>Rose's Christmas Wishlist <span class="tree">🎄</span></h1>
+    <p class="lede">
+      Hello, and thank you for thinking of Rose! Have a browse, buy from any shop you like, then
+      <strong>tap “Claim This Gift”</strong> so nobody else buys the same thing. Claims update live for everyone.
+    </p>
+
+    <ol class="steps">
+      <li><b>1</b><span><strong>Pick a gift</strong> and check the notes on its card.</span></li>
+      <li><b>2</b><span><strong>Tap “Claim This Gift”</strong> and add your name. Only the organiser sees it.</span></li>
+      <li><b>3</b><span><strong>Buy it</strong> via “View / Buy ↗” or any shop you prefer.</span></li>
+    </ol>
+
+    <p class="size-note"><span aria-hidden="true">✳︎</span><span>Please check the <strong>sizes, colours and versions</strong> listed on each card before ordering.</span></p>
+
+    <div class="progress" aria-live="polite">
+      <div class="progress-row">
+        <div class="progress-label" id="progress-label">Loading the list…</div>
+        <div class="progress-sub" id="progress-sub"></div>
+      </div>
+      <div class="bar" role="progressbar" aria-label="Gifts claimed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><span id="bar-fill"></span></div>
+    </div>
+
+    <div id="org-area"></div>
+  </div>
+</header>
+
+<div class="filters" id="filters">
+  <div class="wrap">
+    <div class="filter-top">
+      <label class="search">
+        <span class="sr-only">Search gifts</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Search gifts…" autocomplete="off" enterkeyhint="search">
+      </label>
+      <label class="sr-only" for="sort">Sort</label>
+      <select id="sort" class="sort">
+        <option value="featured">Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+    <div class="pills" role="toolbar" aria-label="Filters">
+      <button class="pill toggle" type="button" data-filter="available" aria-pressed="false"><span class="sw" aria-hidden="true"></span>Available Only</button>
+      <span class="pill-sep" aria-hidden="true"></span>
+      <button class="pill" type="button" data-filter="budget" data-value="all" aria-pressed="true">All Prices</button>
+      <button class="pill" type="button" data-filter="budget" data-value="u20" aria-pressed="false">Under £20</button>
+      <button class="pill" type="button" data-filter="budget" data-value="20to40" aria-pressed="false">£20–£40</button>
+      <button class="pill" type="button" data-filter="budget" data-value="40p" aria-pressed="false">£40+</button>
+      <span class="pill-sep" aria-hidden="true"></span>
+      <button class="pill" type="button" data-filter="cat" data-value="all" aria-pressed="true">All</button>
+      <button class="pill" type="button" data-filter="cat" data-value="gaming" aria-pressed="false">Gaming</button>
+      <button class="pill" type="button" data-filter="cat" data-value="crafts" aria-pressed="false">Crafts, Books &amp; Kitchen</button>
+      <button class="pill" type="button" data-filter="cat" data-value="style" aria-pressed="false">Style, Plush &amp; Gift Cards</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap" id="list"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Made with love for Rose · Merry Christmas 🎁</span>
+    <button class="btn-text" id="org-open-bottom" type="button">Organiser View</button>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:16px;text-align:center">Please enable JavaScript to view and claim gifts.</p></noscript>
+
+<script type="module">
+/* =====================================================================
+   CONFIGURATION — the only part you need to edit
+   =====================================================================
+
+   1) FIREBASE (for live sync across everyone's phones)
+      Firebase console → Project settings → General → "Your apps" → Web app
+      → copy the values from the firebaseConfig snippet into the object below.
+      The important ones are apiKey and databaseURL (Realtime Database URL,
+      e.g. https://your-project-default-rtdb.europe-west1.firebasedatabase.app).
+
+      While these still say "PASTE_…", the page falls back to saving claims
+      in this browser only (localStorage) and shows a reminder in Organiser View.
+
+   2) ORGANISER_PIN — the 4-digit PIN that unlocks Organiser View.
+      Note: this is a light "keep Rose from peeking" lock, not real security.
+
+   3) DB_PATH — where the list lives inside your database. Change it (e.g.
+      "roseWishlist2027") to start a fresh list next year.
+   ===================================================================== */
+const CONFIG = {
+  firebase: {
+    apiKey:            "PASTE_YOUR_API_KEY",
+    authDomain:        "PASTE_YOUR_PROJECT.firebaseapp.com",
+    databaseURL:       "PASTE_YOUR_DATABASE_URL",
+    projectId:         "PASTE_YOUR_PROJECT_ID",
+    storageBucket:     "",
+    messagingSenderId: "",
+    appId:             ""
+  },
+  ORGANISER_PIN: "1225",
+  DB_PATH: "roseWishlist2026",
+};
+/* ===================================================================== */
+
+const FIREBASE_VERSION = "10.12.2";
+
+const CATEGORIES = [
+  { id: "gaming", label: "Gaming" },
+  { id: "crafts", label: "Crafts, Books & Kitchen" },
+  { id: "style",  label: "Style, Plush & Gift Cards" },
+];
+const CAT_LABEL = Object.fromEntries(CATEGORIES.map(c => [c.id, c.label]));
+const CAT_ORDER = Object.fromEntries(CATEGORIES.map((c, i) => [c.id, i]));
+
+const SEED = [
+  { id: "needoh",     order: 1,  cat: "crafts", title: "NeeDoh Squish Toy", price: "£4–£14",
+    note: "Any fun texture or colour (e.g., Nice Cube or Gumdrop).",
+    url: "https://www.mysmallworld.co.uk/collections/the-needoh-shop" },
+  { id: "lottie",     order: 2,  cat: "crafts", title: "Lottie Brooks's Twelve Disasters of Christmas (Katie Kirby)", price: "£14.99",
+    note: "Hardback book — available at Waterstones, Daunt Books, or local bookshops.",
+    url: "https://redlionbooks.co.uk/product/lottie-brookss-twelve-disasters-of-christmas-by-katie-kirby/" },
+  { id: "slime",      order: 3,  cat: "crafts", title: "PeachyBbies Slime", price: "£8–£15",
+    note: "Fruity, cloud, or butter slime textures are favourites.",
+    url: "https://peachybbies.com/en-gb" },
+  { id: "clay",       order: 4,  cat: "crafts", title: "Air-Dry Clay Starter Kit", price: "£10–£20",
+    note: "DAS white air-dry clay + sculpting tools & varnish.",
+    url: "https://www.hobbycraft.co.uk/hobbies-games/clay-modelling/air-drying-clay/" },
+  { id: "starbucks",  order: 5,  cat: "style",  title: "Starbucks Gift Card", price: "£10–£25",
+    note: "She loves iced drinks & hot chocolates — physical card or eGift.",
+    url: "https://prezzee.uk/en-gb/uk/store/starbucks-uk-gift-card" },
+  { id: "cookbook",   order: 6,  cat: "crafts", title: "Teen Baking Cookbook", price: "£12–£20",
+    note: "Cookies, brownies, and fun dessert recipes.",
+    url: "https://www.waterstones.com/category/food-drink/baking" },
+  { id: "owala",      order: 7,  cat: "style",  title: "Owala FreeSip Water Bottle (24oz)", price: "£25.60–£31.99",
+    note: "24oz size — pastel or bright colourways preferred.",
+    url: "https://owalalife.com/en-gb/products/freesip" },
+  { id: "jellycat",   order: 8,  cat: "style",  title: "Jellycat Plush", price: "£20–£45",
+    note: "Amuseables or Bashful range — add which one you picked in your claim note so there are no duplicates!",
+    url: "https://jellycat.com/" },
+  { id: "wobbly",     order: 9,  cat: "gaming", title: "Wobbly Life (Nintendo Switch)", price: "£18.99",
+    note: "Physical Switch cartridge.",
+    url: "https://www.argos.co.uk/product/7767779" },
+  { id: "tomodachi",  order: 10, cat: "gaming", title: "Tomodachi Life: Living the Dream (Nintendo Switch)", price: "£44.99",
+    note: "Nintendo Switch version.",
+    url: "https://www.argos.co.uk/product/8115791" },
+  { id: "rayman",     order: 11, cat: "gaming", title: "Rayman Legends: Definitive Edition (Nintendo Switch)", price: "£12.99",
+    note: "Nintendo Switch physical edition.",
+    url: "https://www.argos.co.uk/product/5815128" },
+  { id: "sports",     order: 12, cat: "gaming", title: "Nintendo Switch Sports", price: "£39.99",
+    note: "Includes leg strap bundle if available.",
+    url: "https://www.smythstoys.com/uk/en-gb/" },
+  { id: "westfield",  order: 13, cat: "style",  title: "Westfield London Gift Card", price: "£20–£50",
+    note: "For shopping trips at Westfield White City.",
+    url: "https://www.westfield.com/en/united-kingdom/london/services/giftcard" },
+  { id: "donut",      order: 14, cat: "crafts", title: "Mini Donut Maker", price: "£20–£30",
+    note: "Compact electric mini donut maker with UK plug.",
+    url: "https://www.argos.co.uk/sd/donut-maker/" },
+  { id: "icecream",   order: 15, cat: "crafts", title: "Rolled Ice Cream Maker Pan", price: "£20–£35",
+    note: "Freezer-plate rolled ice cream pan with spatulas.",
+    url: "https://www.argos.co.uk/browse/appliances/small-cooking-appliances/ice-cream-makers/c:29567/" },
+  { id: "joggers",    order: 16, cat: "style",  title: "iets frans... Navy Harri Joggers (Urban Outfitters)", price: "£52.00",
+    note: "Colour: Navy — check size with Dad before ordering!",
+    url: "https://www.urbanoutfitters.com/en-gb/shop/iets-frans-navy-harri-joggers" },
+];
+
+/* ---------------- Utilities ---------------- */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const clip = (s, n) => String(s ?? "").trim().slice(0, n);
+const store = (area) => ({
+  get(k, fallback) { try { const v = area.getItem(k); return v == null ? fallback : JSON.parse(v); } catch { return fallback; } },
+  set(k, v) { try { area.setItem(k, JSON.stringify(v)); } catch {} },
+  del(k) { try { area.removeItem(k); } catch {} },
+});
+const local = store((() => { try { return window.localStorage; } catch { return null; } })() || { getItem() { return null; }, setItem() {}, removeItem() {} });
+const session = store((() => { try { return window.sessionStorage; } catch { return null; } })() || { getItem() { return null; }, setItem() {}, removeItem() {} });
+
+function parsePrice(str) {
+  const nums = (String(str).replace(/,/g, "").match(/\d+(?:\.\d+)?/g) || []).map(Number);
+  if (!nums.length) return { min: 0, max: 0 };
+  return { min: Math.min(...nums), max: Math.max(...nums) };
+}
+function safeUrl(u) {
+  try { const url = new URL(String(u)); return /^https?:$/.test(url.protocol) ? url.href : null; } catch { return null; }
+}
+async function hashPin(itemId, pin) {
+  const text = `rose-wishlist:${itemId}:${pin}`;
+  try {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+  } catch {
+    let h = 5381; for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0;
+    return "d" + (h >>> 0).toString(16);
+  }
+}
+function fmtDate(ts) {
+  if (!ts) return "";
+  try { return new Date(ts).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch { return ""; }
+}
+
+/* ---------------- Data stores ---------------- */
+function isFirebaseConfigured() {
+  const c = CONFIG.firebase || {};
+  return !!(c.apiKey && c.databaseURL && !/PASTE/i.test(c.apiKey + c.databaseURL) && /^https:\/\//.test(c.databaseURL));
+}
+
+function createLocalStore() {
+  const KEY = `wishlist:${CONFIG.DB_PATH}`;
+  const read = () => { const d = local.get(KEY, null) || {}; return { claims: d.claims || {}, extras: d.extras || {} }; };
+  let listener = () => {};
+  const write = (d) => { local.set(KEY, d); listener(read()); };
+  return {
+    mode: "local",
+    subscribe(cb) {
+      listener = cb; cb(read());
+      window.addEventListener("storage", e => { if (e.key === KEY) cb(read()); });
+    },
+    async claim(id, claim) {
+      const d = read();
+      if (d.claims[id]) return { ok: false, reason: "taken" };
+      d.claims[id] = claim; write(d); return { ok: true };
+    },
+    async unclaim(id, pinHash) {
+      const d = read(); const c = d.claims[id];
+      if (!c) return { ok: false, reason: "gone" };
+      if (!c.pinHash) return { ok: false, reason: "nopin" };
+      if (c.pinHash !== pinHash) return { ok: false, reason: "wrong" };
+      delete d.claims[id]; write(d); return { ok: true };
+    },
+    async forceUnclaim(id) { const d = read(); delete d.claims[id]; write(d); },
+    async addItem(item) { const d = read(); const id = "c" + Date.now().toString(36); d.extras[id] = item; write(d); return id; },
+    async removeItem(id) { const d = read(); delete d.extras[id]; delete d.claims[id]; write(d); },
+  };
+}
+
+async function createFirebaseStore() {
+  const base = `https://www.gstatic.com/firebasejs/${FIREBASE_VERSION}`;
+  const [{ initializeApp }, db$] = await Promise.all([
+    import(`${base}/firebase-app.js`),
+    import(`${base}/firebase-database.js`),
+  ]);
+  const { getDatabase, ref, onValue, runTransaction, set, remove, push } = db$;
+  const app = initializeApp(CONFIG.firebase);
+  const db = getDatabase(app);
+  const P = CONFIG.DB_PATH;
+  return {
+    mode: "firebase",
+    subscribe(cb, onError, onConnected) {
+      onValue(ref(db, P), snap => {
+        const v = snap.val() || {};
+        cb({ claims: v.claims || {}, extras: v.extras || {} });
+      }, onError);
+      onValue(ref(db, ".info/connected"), s => onConnected(!!s.val()));
+    },
+    // Atomic: the transaction only writes if nobody holds the claim on the server.
+    async claim(id, claim) {
+      const r = await runTransaction(ref(db, `${P}/claims/${id}`), cur => (cur ? undefined : claim), { applyLocally: false });
+      return r.committed ? { ok: true } : { ok: false, reason: "taken" };
+    },
+    async unclaim(id, pinHash) {
+      let reason = null;
+      const r = await runTransaction(ref(db, `${P}/claims/${id}`), cur => {
+        if (!cur) { reason = "gone"; return; }
+        if (!cur.pinHash) { reason = "nopin"; return; }
+        if (cur.pinHash !== pinHash) { reason = "wrong"; return; }
+        reason = null; return null;
+      }, { applyLocally: false });
+      return r.committed ? { ok: true } : { ok: false, reason: reason || "gone" };
+    },
+    async forceUnclaim(id) { await remove(ref(db, `${P}/claims/${id}`)); },
+    async addItem(item) { const r = push(ref(db, `${P}/extras`)); await set(r, item); return r.key; },
+    async removeItem(id) {
+      await Promise.all([remove(ref(db, `${P}/extras/${id}`)), remove(ref(db, `${P}/claims/${id}`))]);
+    },
+  };
+}
+
+/* ---------------- App state ---------------- */
+const state = {
+  db: null,
+  data: { claims: {}, extras: {} },
+  loaded: false,
+  connected: null,
+  syncError: null,
+  organiser: session.get("wishlist:organiser", false) === true,
+  bannerDismissed: local.get("wishlist:bannerDismissed", false) === true,
+  mine: local.get(`wishlist:mine:${CONFIG.DB_PATH}`, {}) || {},
+  f: { available: false, budget: "all", cat: "all", q: "", sort: "featured" },
+};
+
+function saveMine() { local.set(`wishlist:mine:${CONFIG.DB_PATH}`, state.mine); }
+
+function normaliseClaim(c) {
+  if (!c || typeof c !== "object") return null;
+  return {
+    name: clip(c.name, 60) || "Someone",
+    note: clip(c.note, 200),
+    notePublic: c.notePublic === true,
+    pinHash: typeof c.pinHash === "string" ? c.pinHash : null,
+    at: typeof c.at === "number" ? c.at : null,
+  };
+}
+
+function allItems() {
+  const extras = Object.entries(state.data.extras || {})
+    .filter(([, x]) => x && typeof x.title === "string" && x.title.trim())
+    .map(([id, x]) => ({
+      id, custom: true, order: 1000, createdAt: Number(x.createdAt) || 0,
+      title: clip(x.title, 120), cat: CAT_LABEL[x.cat] ? x.cat : "style",
+      price: clip(x.price, 40) || "—", note: clip(x.note, 300), url: x.url || "",
+    }));
+  return [...SEED.map(s => ({ ...s, createdAt: 0 })), ...extras].map(i => ({ ...i, ...parsePrice(i.price) }));
+}
+const claimOf = id => normaliseClaim(state.data.claims?.[id]);
+
+function featuredCmp(a, b) {
+  return (CAT_ORDER[a.cat] - CAT_ORDER[b.cat]) || (a.order - b.order) || (a.createdAt - b.createdAt);
+}
+function matchesBudget(i, b) {
+  switch (b) {
+    case "u20":    return i.min < 20;
+    case "20to40": return i.min <= 40 && i.max >= 20;
+    case "40p":    return i.max >= 40;
+    default:       return true;
+  }
+}
+
+/* ---------------- Rendering ---------------- */
+function render() {
+  renderProgress();
+  renderOrganiserArea();
+  renderList();
+  $("#org-top-label").textContent = state.organiser ? "Organiser ✓" : "Organiser";
+}
+
+function renderProgress() {
+  const items = allItems();
+  const total = items.length;
+  const claimed = items.filter(i => claimOf(i.id)).length;
+  const avail = total - claimed;
+  const pct = total ? Math.round((claimed / total) * 100) : 0;
+  if (!state.loaded) {
+    $("#progress-label").textContent = "Checking which gifts are claimed…";
+    $("#progress-sub").textContent = "";
+  } else {
+    $("#progress-label").innerHTML = avail === 0
+      ? `<span class="num">All ${total}</span> gifts have been claimed — thank you! 🎉`
+      : `<span class="num">${avail}</span> of ${total} gifts still available`;
+    $("#progress-sub").textContent = `${claimed} claimed`;
+  }
+  $("#bar-fill").style.width = state.loaded ? pct + "%" : "0%";
+  $("#bar").setAttribute("aria-valuenow", String(pct));
+}
+
+function renderOrganiserArea() {
+  const el = $("#org-area");
+  if (!state.organiser) { el.innerHTML = ""; return; }
+  let sync;
+  if (state.db?.mode === "firebase") {
+    sync = state.connected ? `<span class="sync-dot on"></span>Live sync on`
+      : state.connected === false ? `<span class="sync-dot off"></span>Offline — reconnecting`
+      : `<span class="sync-dot"></span>Connecting…`;
+  } else {
+    sync = `<span class="sync-dot"></span>This device only`;
+  }
+  let banner = "";
+  if (state.syncError) {
+    banner = `<div class="banner error" role="alert"><p><strong>Live sync problem:</strong> ${esc(state.syncError)}. Check the database rules and <code>databaseURL</code>.</p></div>`;
+  } else if (state.db?.mode === "local" && !state.bannerDismissed) {
+    banner = `<div class="banner" role="note">
+      <p><strong>Claims are only saved on this device.</strong> Paste your Firebase config into the <code>CONFIG</code> block at the top of the script in <code>index.html</code> so claims sync across everyone's phones.</p>
+      <button class="icon-btn" type="button" data-act="dismiss-banner" aria-label="Dismiss">×</button></div>`;
+  }
+  el.innerHTML = `
+    <div class="org-bar">
+      <span class="org-title">Organiser View <span class="sync">${sync}</span></span>
+      <button class="btn btn-light" type="button" data-act="add-gift">+ Add New Gift</button>
+      <button class="btn btn-outline-light" type="button" data-act="export">Export Summary</button>
+      <button class="btn btn-outline-light" type="button" data-act="lock">Lock</button>
+    </div>${banner}`;
+}
+
+function cardHTML(i) {
+  const c = claimOf(i.id);
+  const url = safeUrl(i.url);
+  const mine = !!state.mine[i.id];
+  const viewBtn = url
+    ? `<a class="btn btn-ghost" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${c ? "View ↗" : "View / Buy ↗"}</a>` : "";
+  let body, actions;
+  if (!c) {
+    body = "";
+    actions = `${viewBtn}<button class="btn btn-primary" type="button" data-act="claim" data-id="${esc(i.id)}">Claim This Gift</button>`;
+  } else {
+    const pub = c.note && c.notePublic ? `<p class="pub-note">${esc(c.note)}</p>` : "";
+    const org = state.organiser ? `
+      <div class="org-info">
+        <span class="lbl">Claimed by</span>
+        <span class="claimer">${esc(c.name)}</span>
+        ${c.note ? `<span class="priv"><strong>${c.notePublic ? "Public" : "Private"} note:</strong> ${esc(c.note)}</span>` : ""}
+        <span style="color:var(--faint)">${esc(fmtDate(c.at))}${c.pinHash ? " · has PIN" : " · no PIN"}</span>
+      </div>` : "";
+    body = `
+      <div class="claim-box">
+        <div><span class="badge">Claimed ✓</span>${mine ? ` <span class="badge mine">by you, on this device</span>` : ""}</div>
+        <p class="who">Claimed by a family member or friend</p>
+        ${pub}${org}
+      </div>`;
+    actions = `${viewBtn}` +
+      (state.organiser
+        ? `<button class="btn btn-danger" type="button" data-act="reset" data-id="${esc(i.id)}">Reset / Unclaim</button>`
+        : `<button class="btn-text" type="button" data-act="unclaim" data-id="${esc(i.id)}">I claimed this — unclaim</button>`);
+  }
+  if (state.organiser && i.custom) {
+    actions += `<button class="btn-text" type="button" data-act="remove" data-id="${esc(i.id)}">Remove gift</button>`;
+  }
+  return `
+    <article class="card${c ? " is-claimed" : ""}" data-id="${esc(i.id)}">
+      <div class="card-top">
+        <span class="tag">${esc(CAT_LABEL[i.cat])}${i.custom ? ` <span class="custom-tag">New</span>` : ""}</span>
+        <span class="price">${esc(i.price)}</span>
+      </div>
+      <h3>${esc(i.title)}</h3>
+      ${i.note ? `<p class="note">${esc(i.note)}</p>` : ""}
+      <div class="spacer"></div>
+      ${body}
+      <div class="actions">${actions}</div>
+    </article>`;
+}
+
+function renderList() {
+  const { available, budget, cat, q, sort } = state.f;
+  const query = q.trim().toLowerCase();
+  let items = allItems().filter(i =>
+    (!available || !claimOf(i.id)) &&
+    (cat === "all" || i.cat === cat) &&
+    matchesBudget(i, budget) &&
+    (!query || `${i.title} ${i.note}`.toLowerCase().includes(query))
+  );
+  const el = $("#list");
+  if (!items.length) {
+    el.innerHTML = `<div class="empty"><h2>No gifts match</h2><p>Try a different search or filter.</p>
+      <button class="btn btn-ghost" type="button" data-act="clear-filters">Clear all filters</button></div>`;
+    return;
+  }
+  if (sort === "featured") {
+    items.sort(featuredCmp);
+    el.innerHTML = CATEGORIES.map(c => {
+      const group = items.filter(i => i.cat === c.id);
+      if (!group.length) return "";
+      const left = group.filter(i => !claimOf(i.id)).length;
+      return `<section class="section" aria-labelledby="h-${c.id}">
+        <div class="section-head"><h2 id="h-${c.id}">${esc(c.label)}</h2><span class="count">${left} of ${group.length} available</span></div>
+        <div class="grid">${group.map(cardHTML).join("")}</div></section>`;
+    }).join("");
+  } else {
+    items.sort((a, b) => sort === "low" ? (a.min - b.min) || featuredCmp(a, b) : (b.max - a.max) || featuredCmp(a, b));
+    el.innerHTML = `<div class="section"><div class="grid">${items.map(cardHTML).join("")}</div></div>`;
+  }
+}
+
+function syncPills() {
+  document.querySelectorAll(".pill[data-filter]").forEach(p => {
+    const f = p.dataset.filter;
+    const on = f === "available" ? state.f.available : state.f[f] === p.dataset.value;
+    p.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  $("#search").value = state.f.q;
+  $("#sort").value = state.f.sort;
+}
+
+/* ---------------- Toast ---------------- */
+let toastTimer;
+function toast(msg, ms = 3200) {
+  const t = $("#toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), ms);
+}
+
+/* ---------------- Modal (bottom sheet on mobile) ---------------- */
+const modal = $("#modal");
+let lastFocus = null, closeTimer = null;
+function openModal(titleHTML, bodyHTML, onMount) {
+  clearTimeout(closeTimer);
+  lastFocus = document.activeElement;
+  modal.innerHTML = `
+    <div class="backdrop" data-close></div>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-title">
+      <div class="grabber" aria-hidden="true"></div>
+      <div class="sheet-head"><h2 id="m-title">${titleHTML}</h2>
+        <button class="icon-btn" type="button" data-close aria-label="Close">×</button></div>
+      <div class="sheet-body">${bodyHTML}</div>
+    </div>`;
+  modal.hidden = false;
+  document.documentElement.classList.add("modal-open");
+  requestAnimationFrame(() => requestAnimationFrame(() => modal.classList.add("open")));
+  const sheet = $(".sheet", modal);
+  onMount?.(sheet);
+  const first = sheet.querySelector("input:not([type=checkbox]), textarea, select") || sheet.querySelector("button, a");
+  // Avoid popping the keyboard on touch devices until the sheet has slid up.
+  setTimeout(() => first?.focus({ preventScroll: true }), matchMedia("(pointer: coarse)").matches ? 320 : 30);
+}
+function closeModal() {
+  if (modal.hidden) return;
+  modal.classList.remove("open");
+  document.documentElement.classList.remove("modal-open");
+  closeTimer = setTimeout(() => { modal.hidden = true; modal.innerHTML = ""; }, 260);
+  lastFocus?.focus?.({ preventScroll: true });
+}
+modal.addEventListener("click", e => { if (e.target.closest("[data-close]")) closeModal(); });
+document.addEventListener("keydown", e => {
+  if (modal.hidden) return;
+  if (e.key === "Escape") { closeModal(); return; }
+  if (e.key === "Tab") {
+    const f = [...modal.querySelectorAll("button, a[href], input, select, textarea")].filter(x => !x.disabled && x.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+});
+function formError(form, msg) {
+  const err = $(".form-err", form);
+  err.textContent = msg;
+  form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
+}
+function busy(btn, on, label) {
+  btn.disabled = on;
+  if (on) { btn.dataset.label = btn.textContent; btn.textContent = label; }
+  else if (btn.dataset.label) btn.textContent = btn.dataset.label;
+}
+const pinInput = (name, label, hint, required) => `
+  <label class="field"><span>${label}${required ? " <em>*</em>" : ""}</span>
+    <input class="pin" name="${name}" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="••••">
+    ${hint ? `<small>${hint}</small>` : ""}</label>`;
+const digitsOnly = (form) => form.querySelectorAll("input.pin").forEach(i =>
+  i.addEventListener("input", () => { i.value = i.value.replace(/\D/g, "").slice(0, 4); }));
+
+/* ---------------- Flows ---------------- */
+function findItem(id) { return allItems().find(i => i.id === id); }
+
+function openClaim(id) {
+  const item = findItem(id);
+  if (!item) return;
+  if (claimOf(id)) { toast("Someone has just claimed this one."); render(); return; }
+  openModal("Claim this gift", `
+    <p class="sheet-sub"><strong>${esc(item.title)}</strong> · ${esc(item.price)}</p>
+    <form id="claim-form" novalidate>
+      <label class="field"><span>Your name <em>*</em></span>
+        <input name="name" required maxlength="60" autocomplete="name" placeholder="e.g. Auntie Sarah">
+        <small>Only the organiser sees your name. Everyone else just sees “Claimed”.</small></label>
+      <label class="field"><span>Optional note</span>
+        <textarea name="note" maxlength="200" rows="2" placeholder="e.g. Got the pink 24oz Owala"></textarea></label>
+      <label class="check"><input type="checkbox" name="public">
+        <span><strong>Show my note on the public list</strong>
+        <small>Useful for Jellycat, Owala, slime etc. so nobody buys the same one. Unticked, only the organiser sees it.</small></span></label>
+      ${pinInput("pin", "4-digit PIN (optional)", "Pick any 4 digits so you can unclaim later if you change your mind.")}
+      <p class="form-err" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Claim This Gift</button>
+    </form>`, sheet => {
+    const form = $("#claim-form", sheet);
+    digitsOnly(form);
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const name = clip(form.name.value, 60);
+      const note = clip(form.note.value, 200);
+      const pin = form.pin.value.trim();
+      if (!name) return formError(form, "Please add your name so the organiser knows who's getting it.");
+      if (pin && !/^\d{4}$/.test(pin)) return formError(form, "The PIN needs to be exactly 4 digits (or leave it blank).");
+      const btn = $("button[type=submit]", form);
+      busy(btn, true, "Claiming…");
+      try {
+        const claim = {
+          name, note, notePublic: !!(note && form.public.checked),
+          pinHash: pin ? await hashPin(id, pin) : null,
+          at: Date.now(),
+        };
+        const r = await state.db.claim(id, claim);
+        if (!r.ok) {
+          busy(btn, false);
+          formError(form, "Sorry, someone claimed this a moment ago. Please choose another gift.");
+          btn.disabled = true;
+          return;
+        }
+        state.mine[id] = true; saveMine();
+        showClaimSuccess(item, !!pin);
+      } catch (err) {
+        console.error(err);
+        busy(btn, false);
+        formError(form, "Couldn't save your claim. Check your connection and try again.");
+      }
+    });
+  });
+}
+
+function showClaimSuccess(item, hasPin) {
+  const url = safeUrl(item.url);
+  openModal("Thank you!", `
+    <div class="center">
+      <div class="success-mark" aria-hidden="true">✓</div>
+      <p class="sheet-sub"><strong>${esc(item.title)}</strong> is now marked as claimed for everyone.</p>
+      <p style="color:var(--muted);font-size:14px;margin:0 0 16px">${hasPin
+        ? "Remember your PIN in case you need to unclaim it later."
+        : "If you change your mind, ask the organiser to unclaim it for you."}</p>
+    </div>
+    <div style="display:grid;gap:8px">
+      ${url ? `<a class="btn btn-primary btn-block" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Go to shop ↗</a>` : ""}
+      <button class="btn btn-block" type="button" data-close>Back to the list</button>
+    </div>`);
+}
+
+function openUnclaim(id) {
+  const item = findItem(id); const c = claimOf(id);
+  if (!item || !c) return;
+  if (!c.pinHash) {
+    openModal("Unclaim this gift", `
+      <p class="sheet-sub"><strong>${esc(item.title)}</strong></p>
+      <p style="color:var(--muted)">No PIN was set when this was claimed, so only the organiser can unclaim it. Just send them a message!</p>
+      <button class="btn btn-block" type="button" data-close>OK</button>`);
+    return;
+  }
+  openModal("Unclaim this gift", `
+    <p class="sheet-sub"><strong>${esc(item.title)}</strong> will become available again for others.</p>
+    <form id="unclaim-form" novalidate>
+      ${pinInput("pin", "Enter the PIN you chose when claiming", "", true)}
+      <p class="form-err" role="alert"></p>
+      <button class="btn btn-danger btn-block" type="submit">Unclaim</button>
+    </form>`, sheet => {
+    const form = $("#unclaim-form", sheet);
+    digitsOnly(form);
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const pin = form.pin.value.trim();
+      if (!/^\d{4}$/.test(pin)) return formError(form, "Please enter your 4-digit PIN.");
+      const btn = $("button[type=submit]", form);
+      busy(btn, true, "Checking…");
+      try {
+        const r = await state.db.unclaim(id, await hashPin(id, pin));
+        busy(btn, false);
+        if (r.ok) { delete state.mine[id]; saveMine(); closeModal(); toast("Unclaimed — it's available again."); return; }
+        if (r.reason === "wrong") { form.pin.value = ""; return formError(form, "That PIN doesn't match. Try again or ask the organiser."); }
+        closeModal(); toast("This gift isn't claimed any more.");
+      } catch (err) { console.error(err); busy(btn, false); formError(form, "Couldn't reach the list. Try again."); }
+    });
+  });
+}
+
+function openOrganiserLogin() {
+  if (state.organiser) { $("#org-area").scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+  openModal("Organiser View", `
+    <p class="sheet-sub">Shows who claimed what. Please don't let Rose peek! 🤫</p>
+    <form id="org-form" novalidate>
+      ${pinInput("pin", "Organiser PIN", "", true)}
+      <p class="form-err" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Unlock</button>
+    </form>`, sheet => {
+    const form = $("#org-form", sheet);
+    digitsOnly(form);
+    form.pin.addEventListener("input", () => { if (form.pin.value.length === 4) form.requestSubmit?.(); });
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      if (form.pin.value === String(CONFIG.ORGANISER_PIN)) {
+        state.organiser = true; session.set("wishlist:organiser", true);
+        closeModal(); render(); toast("Organiser View unlocked");
+      } else { form.pin.value = ""; formError(form, "Incorrect PIN."); }
+    });
+  });
+}
+
+function lockOrganiser() {
+  state.organiser = false; session.del("wishlist:organiser"); render(); toast("Organiser View locked");
+}
+
+function confirmReset(id) {
+  const item = findItem(id); const c = claimOf(id);
+  if (!item || !c) return;
+  openModal("Reset this claim?", `
+    <p class="sheet-sub"><strong>${esc(item.title)}</strong> — claimed by ${esc(c.name)}</p>
+    <p style="color:var(--muted);margin-top:0">It will show as available to everyone again.</p>
+    <div style="display:grid;gap:8px">
+      <button class="btn btn-danger btn-block" type="button" id="do-reset">Reset / Unclaim</button>
+      <button class="btn btn-block" type="button" data-close>Cancel</button>
+    </div>`, sheet => {
+    $("#do-reset", sheet).addEventListener("click", async e => {
+      busy(e.currentTarget, true, "Resetting…");
+      try { await state.db.forceUnclaim(id); closeModal(); toast("Claim reset"); }
+      catch (err) { console.error(err); busy(e.currentTarget, false); toast("Couldn't reset. Check your connection."); }
+    });
+  });
+}
+
+function confirmRemove(id) {
+  const item = findItem(id);
+  if (!item?.custom) return;
+  openModal("Remove this gift?", `
+    <p class="sheet-sub"><strong>${esc(item.title)}</strong> will be removed from the list${claimOf(id) ? ", along with its claim" : ""}.</p>
+    <div style="display:grid;gap:8px">
+      <button class="btn btn-danger btn-block" type="button" id="do-remove">Remove gift</button>
+      <button class="btn btn-block" type="button" data-close>Cancel</button>
+    </div>`, sheet => {
+    $("#do-remove", sheet).addEventListener("click", async e => {
+      busy(e.currentTarget, true, "Removing…");
+      try { await state.db.removeItem(id); closeModal(); toast("Gift removed"); }
+      catch (err) { console.error(err); busy(e.currentTarget, false); toast("Couldn't remove. Check your connection."); }
+    });
+  });
+}
+
+function openAddGift() {
+  openModal("Add a new gift", `
+    <form id="add-form" novalidate>
+      <label class="field"><span>Title <em>*</em></span><input name="title" maxlength="120" required placeholder="e.g. Sketchbook & brush pens"></label>
+      <label class="field"><span>Category <em>*</em></span>
+        <select name="cat">${CATEGORIES.map(c => `<option value="${c.id}">${esc(c.label)}</option>`).join("")}</select></label>
+      <label class="field"><span>Price <em>*</em></span><input name="price" maxlength="40" required placeholder="e.g. £15 or £10–£20" inputmode="text"></label>
+      <label class="field"><span>Note</span><textarea name="note" maxlength="300" rows="2" placeholder="Sizes, colours, preferences…"></textarea></label>
+      <label class="field"><span>Shop link (URL)</span><input name="url" type="url" inputmode="url" maxlength="500" placeholder="https://…" autocapitalize="off" autocorrect="off"></label>
+      <p class="form-err" role="alert"></p>
+      <button class="btn btn-primary btn-block" type="submit">Add to Wishlist</button>
+    </form>`, sheet => {
+    const form = $("#add-form", sheet);
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const title = clip(form.title.value, 120);
+      let price = clip(form.price.value, 40);
+      const rawUrl = form.url.value.trim();
+      if (!title) return formError(form, "Please add a title.");
+      if (!price) return formError(form, "Please add a price or price range.");
+      if (/^\d/.test(price)) price = "£" + price;
+      let url = "";
+      if (rawUrl) {
+        url = safeUrl(/^https?:\/\//i.test(rawUrl) ? rawUrl : "https://" + rawUrl);
+        if (!url) return formError(form, "That link doesn't look right. It should start with https://");
+      }
+      const btn = $("button[type=submit]", form);
+      busy(btn, true, "Adding…");
+      try {
+        await state.db.addItem({ title, cat: form.cat.value, price, note: clip(form.note.value, 300), url, createdAt: Date.now() });
+        closeModal(); toast("Gift added to the list");
+      } catch (err) { console.error(err); busy(btn, false); formError(form, "Couldn't save. Check your connection and database rules."); }
+    });
+  });
+}
+
+function buildSummary() {
+  const items = allItems().sort(featuredCmp);
+  const claimed = items.filter(i => claimOf(i.id));
+  const avail = items.filter(i => !claimOf(i.id));
+  const date = new Date().toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" });
+  const L = [];
+  L.push("ROSE'S CHRISTMAS WISHLIST — SUMMARY", date, "");
+  L.push(`${avail.length} of ${items.length} gifts still available · ${claimed.length} claimed`, "");
+  L.push(`CLAIMED (${claimed.length})`);
+  if (!claimed.length) L.push("  (none yet)");
+  claimed.forEach(i => {
+    const c = claimOf(i.id);
+    L.push(`✓ ${i.title} (${i.price}) — ${c.name}`);
+    if (c.note) L.push(`    ${c.notePublic ? "Public" : "Private"} note: ${c.note}`);
+  });
+  L.push("", `STILL AVAILABLE (${avail.length})`);
+  if (!avail.length) L.push("  (everything's claimed!)");
+  CATEGORIES.forEach(cat => {
+    const g = avail.filter(i => i.cat === cat.id);
+    if (!g.length) return;
+    L.push(`  ${cat.label}`);
+    g.forEach(i => L.push(`  • ${i.title} (${i.price})`));
+  });
+  return L.join("\n");
+}
+
+async function copyText(text) {
+  try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; } } catch {}
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;";
+  document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+  let ok = false; try { ok = document.execCommand("copy"); } catch {}
+  ta.remove(); return ok;
+}
+
+async function exportSummary() {
+  const text = buildSummary();
+  const ok = await copyText(text);
+  openModal(ok ? "Summary copied ✓" : "Copy summary", `
+    <p class="sheet-sub">${ok ? "Paste it into WhatsApp, Notes or an email." : "Your browser blocked automatic copying — select the text below and copy it."}</p>
+    <textarea class="summary-text" readonly>${esc(text)}</textarea>
+    <div style="display:grid;gap:8px;margin-top:12px">
+      <button class="btn btn-primary btn-block" type="button" id="copy-again">Copy again</button>
+      <button class="btn btn-block" type="button" data-close>Done</button>
+    </div>`, sheet => {
+    $("#copy-again", sheet).addEventListener("click", async () => {
+      const t = $(".summary-text", sheet); t.focus(); t.select();
+      toast((await copyText(text)) ? "Copied to clipboard" : "Select the text and copy manually");
+    });
+  });
+  if (ok) toast("Summary copied to clipboard");
+}
+
+/* ---------------- Events ---------------- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-act]");
+  if (!t || modal.contains(t)) return;
+  const id = t.dataset.id;
+  switch (t.dataset.act) {
+    case "claim": openClaim(id); break;
+    case "unclaim": openUnclaim(id); break;
+    case "reset": confirmReset(id); break;
+    case "remove": confirmRemove(id); break;
+    case "add-gift": openAddGift(); break;
+    case "export": exportSummary(); break;
+    case "lock": lockOrganiser(); break;
+    case "dismiss-banner": state.bannerDismissed = true; local.set("wishlist:bannerDismissed", true); renderOrganiserArea(); break;
+    case "clear-filters":
+      state.f = { available: false, budget: "all", cat: "all", q: "", sort: state.f.sort };
+      syncPills(); renderList(); break;
+  }
+});
+
+document.querySelectorAll(".pill[data-filter]").forEach(p => p.addEventListener("click", () => {
+  const f = p.dataset.filter;
+  if (f === "available") state.f.available = !state.f.available;
+  else state.f[f] = p.dataset.value;
+  syncPills(); renderList();
+}));
+let searchTimer;
+$("#search").addEventListener("input", e => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => { state.f.q = e.target.value; renderList(); }, 120);
+});
+$("#search").addEventListener("keydown", e => { if (e.key === "Enter") e.target.blur(); });
+$("#sort").addEventListener("change", e => { state.f.sort = e.target.value; renderList(); });
+$("#org-open-top").addEventListener("click", openOrganiserLogin);
+$("#org-open-bottom").addEventListener("click", openOrganiserLogin);
+
+// Subtle shadow once the filter bar is stuck to the top.
+const filters = $("#filters");
+const sentinel = document.createElement("div");
+filters.before(sentinel);
+new IntersectionObserver(([en]) => filters.classList.toggle("stuck", !en.isIntersecting)).observe(sentinel);
+
+/* ---------------- Boot ---------------- */
+function onData(d) {
+  state.data = d; state.loaded = true; state.syncError = null;
+  // Forget "mine" markers for gifts that are no longer claimed.
+  let changed = false;
+  for (const id of Object.keys(state.mine)) if (!d.claims?.[id]) { delete state.mine[id]; changed = true; }
+  if (changed) saveMine();
+  render();
+}
+
+async function boot() {
+  syncPills();
+  render();
+  if (isFirebaseConfigured()) {
+    try {
+      state.db = await createFirebaseStore();
+      state.db.subscribe(onData,
+        err => { console.error(err); state.syncError = err?.message || "could not read the database"; state.loaded = true; render();
+                 toast("Couldn't load live claims — please refresh in a moment."); },
+        connected => { state.connected = connected; if (state.organiser) renderOrganiserArea(); });
+      return;
+    } catch (err) {
+      console.error("Firebase failed to load, falling back to this device only", err);
+      state.syncError = "Firebase could not be loaded (" + (err?.message || "network error") + ")";
+    }
+  }
+  const err = state.syncError;
+  state.db = createLocalStore();
+  state.db.subscribe(d => { onData(d); state.syncError = err; if (err) renderOrganiserArea(); });
+}
+boot();
+</script>
+</body>
+</html>
